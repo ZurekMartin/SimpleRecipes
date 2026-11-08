@@ -21,8 +21,9 @@
       "unit": "g"
     },
     {
-      "ref": "mozzarella",
-      "amount": 1
+      "name": "mozzarelly",
+      "amount": 130,
+      "unit": "g"
     },
     {
       "name": "česneku",
@@ -32,7 +33,16 @@
   ],
   "steps": [
     "Mozzarellu nakrájíme na drobné kostičky a v mixéru rozmělníme do jemné drobenky.",
-    "Stroužek česneku oloupeme, přidáme k sýru a vše dohladka rozmixujeme.",
+    "Česnek oloupeme, přidáme k sýru a vše dohladka rozmixujeme.",
     "Postupně přilijeme smetanu a mixujeme, dokud nevznikne hladká, hustá a krémová pasta, která se na těsto pěkně roztírá."
+  ],
+  "servings_options": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
   ]
 }

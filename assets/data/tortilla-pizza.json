@@ -1,0 +1,65 @@
+{
+  "id": "tortilla-pizza",
+  "title": "Tortillová pizza",
+  "description": "Netradiční trojúhelníková pizza z tortill krájená na tři diamantové kousky.",
+  "image": "assets/img/photo.jpg",
+  "servings": 3,
+  "servings_unit": "pizza",
+  "tags": [
+    "Slané",
+    "Pizza"
+  ],
+  "ingredients_types": [
+    "Tortilly",
+    "Cheddar",
+    "Salám",
+    "Niva",
+    "Vejce"
+  ],
+  "ingredients": [
+    {
+      "ref": "velka-tortilla",
+      "amount": 6
+    },
+    {
+      "name": "cheddaru",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "salámu",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "name": "nivy",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "ref": "vejce",
+      "amount": 3
+    },
+    {
+      "ref": "paratko",
+      "amount": 9
+    }
+  ],
+  "steps": [
+    "Na jednu tortillu nastrouháme tenkou vrstvu nivy a přikryjeme ji druhou tortillou.",
+    "Cheddar rozdělíme na tři díly a z každého nakrájíme tři podlouhlé kvádříky. Kvádříky zabalíme do tří rohů tortill, čímž vznikne trojúhelník.",
+    "Každý zabalený roh propíchneme ze strany párátkem skrz tortilly a cheddar, aby okraj držel pohromadě.",
+    "Do vzniklé vaničky rozklepneme vejce a okraje tortill důkladně potřeme rozklepnutým vejcem.",
+    "Posypeme troškou nivy, naskládáme kolečka salámu a znovu přisypeme tenkou vrstvu nivy.",
+    "Pizzu pečeme v troubě předehřáté na 200 °C dozlatova.",
+    "Pizzu rozkrájíme vždy od středu strany trojúhelníku do středu pizzy na tři diamantové kousky."
+  ],
+  "servings_options": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ]
+}

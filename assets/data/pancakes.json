@@ -1,0 +1,80 @@
+{
+  "id": "pancakes",
+  "title": "Jemné francouzské palačinky",
+  "description": "Tenké dozlatova upečené palačinky z jednoduchého těsta.",
+  "image": "assets/img/photo.jpg",
+  "servings": 8,
+  "servings_unit": "kus",
+  "tags": [
+    "Sladké",
+    "Palačinky"
+  ],
+  "ingredients_types": [
+    "Mléko",
+    "Polohrubá mouka",
+    "Vejce",
+    "Cukr moučkový",
+    "Máslo",
+    "Olej"
+  ],
+  "ingredients": [
+    {
+      "name": "mléka",
+      "amount": 300,
+      "unit": "ml"
+    },
+    {
+      "name": "polohrubé mouky",
+      "amount": 150,
+      "unit": "g",
+      "scale": {
+        "table": {
+          "4": 75,
+          "8": 150,
+          "12": 225,
+          "16": 300
+        }
+      }
+    },
+    {
+      "ref": "vejce",
+      "amount": 1,
+      "scale": {
+        "table": {
+          "4": 1,
+          "8": 1,
+          "12": 2,
+          "16": 2
+        }
+      }
+    },
+    {
+      "name": "mletého cukru",
+      "amount": 1,
+      "unit": "polevkova-lzice"
+    },
+    {
+      "name": "rozpuštěného másla",
+      "amount": 1,
+      "unit": "polevkova-lzice"
+    },
+    {
+      "name": "oleje na smažení",
+      "amount": null
+    }
+  ],
+  "steps": [
+    "Máslo dáme do malé misky, postavíme ji v mikrovlnce co nejblíž okraje otočného talíře, aby se máslo rozpouštělo rovnoměrně a nepřehřálo se.",
+    "Misku přikryjeme pokličkou a máslo na nízký výkon rozpustíme během pár desítek sekund.",
+    "V míse smícháme mléko, polohrubou mouku, vejce, mletý cukr a máslo do hladkého těsta.",
+    "Pánev dobře rozpálíme a potřeme minimem oleje.",
+    "Nalijeme jednu naběračku těsta a plynulým pohybem pánve ho rychle rozprostřeme do tenké vrstvy.",
+    "Pečeme dozlatova z obou stran."
+  ],
+  "servings_options": [
+    4,
+    8,
+    12,
+    16
+  ]
+}

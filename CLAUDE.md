@@ -16,7 +16,6 @@ index.html                          přehled receptů, vyhledávání, filtry, s
 recipe.html                         detail receptu (?id=<id>), obsah renderuje JS
 CNAME                               CNAME config
 LICENSE                             MIT licence
-robots.txt, sitemap.xml, llms.txt   SEO soubory v kořeni
 assets/css/styles.css               veškerý styl, téma přes data-theme
 assets/js/script.js                 veškerá logika
 assets/data/manifest.json           seznam cest k receptům
@@ -51,12 +50,13 @@ assets/img/favicon.png              favicon a og:image
 - `unit` je klíč z `lexicon.units`. Druh (`kind`) určuje zaokrouhlování: `mass` a `volume` na 1 pod 10, na 5 pod 100, na 10 pod 500, jinak na 50 (u hodnot pod 10 g raději čajová lžička), `spoon` na celé nebo půl, `count` na celá čísla, `pinch` se nemění. Polévková a čajová lžíce jsou různé jednotky (`polevkova-lzice`, `cajova-lzicka`) a jednotka se při přepočtu nikdy nemění.
 - `"small": true` u počitatelného substantiva (cibule) znamená, že se počítá po kusech dolů. Části kusu se sčítají přes recepty v košíku a celý kus se ukáže až při součtu alespoň 1. Menší než 1 se zobrazuje jako „1 malá cibule“ (`nouns.<klíč>.small`).
 - Položka s `name` a `unit` je neutrální surovina. Položka s `ref` je počitatelné substantivum z `lexicon.nouns` a skloňuje se podle množství. Poznámky typu „nakrájená“ nebo „ušlehané“ se v surovinách nezobrazují.
+- `servings_options` omezí stepper na vyjmenované hodnoty (jinak 1–20), obvykle od poloviny po dvojnásobek výchozího počtu. U receptů s nelineárním škálováním (sirup, palačinky) musí mít dotčené suroviny `scale.table` pro všechny hodnoty.
 - `amount: null` znamená neměřitelné množství. `amount_max` vytváří rozsah.
 - `scale: "fixed"` drží množství při každém počtu porcí (např. vejce na potření).
 - `scale: { "table": { "2": 1, "4": [2, 3] } }` přepíše výpočet pro zvolený počet porcí. Hodnota může být číslo, nebo pole `[amount, amount_max]`.
 - `tags` tvoří filtr „Kategorie“, `ingredients_types` filtr „Co mám doma“.
 - Výchozí množství receptu se nesmí změnit bez výslovné žádosti. Škálování běží jen v JS.
-- Nový recept přidat do `manifest.json` a obnovit `sitemap.xml` a `llms.txt`.
+- Nový recept přidat do `manifest.json`.
 - Nová jednotka, substantivum nebo tvar porcí patří do `lexicon.json`, ne do receptu.
 - Skloňování a zaokrouhlování jde výhradně přes pomocné funkce v `script.js` (`formatCount`, `roundQuantity`, `nounForm`, `describeItem`). Text se nikde neskládá ručně.
 
@@ -83,4 +83,3 @@ assets/img/favicon.png              favicon a og:image
 
 - Titulek je statický: `SimpleRecipes · Recepty` na přehledu, `SimpleRecipes · Recept` na detailu. Název receptu do titulku nepatří.
 - Detail nastavuje `canonical`, `og:url`, `og:image`, `meta description` a JSON-LD `Recipe` podle konkrétního receptu. JSON-LD `recipeIngredient` obsahuje přepočtené suroviny pro výchozí počet porcí. Přehled má JSON-LD `WebSite`.
-- Obecná adresa `recipe.html` bez `id` není v sitemapě.

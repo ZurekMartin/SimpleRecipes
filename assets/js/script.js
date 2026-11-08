@@ -751,8 +751,11 @@ const renderRecipe = (recipe, root, dict) => {
     }
     const stepButton = event.target.closest('[data-step]');
     if (!stepButton) return;
-    const next = current + Number(stepButton.dataset.step);
-    if (next < 1 || next > 20) return;
+    const options = recipe.servings_options;
+    const next = options
+      ? options[options.indexOf(current) + Number(stepButton.dataset.step)]
+      : current + Number(stepButton.dataset.step);
+    if (next === undefined || next < 1 || (!options && next > 20)) return;
     current = next;
     drawIngredients();
   });

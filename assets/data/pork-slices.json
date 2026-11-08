@@ -1,0 +1,73 @@
+{
+  "id": "pork-slices",
+  "title": "Vepřové plátky k omáčce",
+  "description": "Rychle usmažené vepřové plátky z plecka, které se hodí k jakékoli omáčce.",
+  "image": "assets/img/photo.jpg",
+  "servings": 2,
+  "servings_unit": "porce",
+  "tags": [
+    "Slané",
+    "Maso",
+    "Hlavní jídlo"
+  ],
+  "ingredients_types": [
+    "Vepřové maso",
+    "Paprika mletá",
+    "Černý pepř",
+    "Tymián",
+    "Rozmarýn",
+    "Sůl",
+    "Olej"
+  ],
+  "ingredients": [
+    {
+      "name": "vepřového plecka",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "name": "červené mleté papriky",
+      "amount": 1,
+      "unit": "cajova-lzicka"
+    },
+    {
+      "name": "pepře",
+      "amount": null,
+      "unit": "spetka"
+    },
+    {
+      "name": "tymiánu",
+      "amount": null,
+      "unit": "spetka"
+    },
+    {
+      "name": "rozmarýnu",
+      "amount": null,
+      "unit": "spetka"
+    },
+    {
+      "name": "soli",
+      "amount": null,
+      "unit": "spetka"
+    },
+    {
+      "name": "oleje na smažení",
+      "amount": null
+    }
+  ],
+  "steps": [
+    "Plecko necháme zahřát na pokojovou teplotu, nakrájíme na plátky silné asi 1,5 cm a osušíme.",
+    "Z obou stran dobře osolíme a posypeme pepřem, tymiánem a rozmarýnem.",
+    "Pánev s trochou oleje rozpálíme na vysoký stupeň, dokud se olej nezačne vlnit.",
+    "Plátky vložíme na pánev a bez obracení necháme asi 2 minuty zatáhnout do zlatohnědé kůrky.",
+    "Obrátíme, stejně zatáhneme z druhé strany, ohřev stáhneme na střední a plátky posypeme červenou paprikou, aby nezhořkla.",
+    "Dopékáme ještě 2 až 3 minuty z každé strany, dokud nemají uvnitř asi 70 °C.",
+    "Hotové plátky necháme 5 minut odpočinout pod alobalem a podáváme s přílohou a omáčkou."
+  ],
+  "servings_options": [
+    1,
+    2,
+    3,
+    4
+  ]
+}

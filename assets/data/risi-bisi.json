@@ -1,0 +1,77 @@
+{
+  "id": "risi-bisi",
+  "title": "Risi bisi",
+  "description": "Rychlé risi bisi hotové do půl hodiny.",
+  "image": "assets/img/photo.jpg",
+  "servings": 2,
+  "servings_unit": "porce",
+  "tags": [
+    "Slané",
+    "Hlavní jídlo"
+  ],
+  "ingredients_types": [
+    "Rýže",
+    "Cibule",
+    "Šunka",
+    "Máslo",
+    "Hrášek",
+    "Eidam"
+  ],
+  "ingredients": [
+    {
+      "name": "předvařené rýže",
+      "amount": 2,
+      "unit": "sacek"
+    },
+    {
+      "ref": "cibule",
+      "amount": 1,
+      "small": true
+    },
+    {
+      "name": "šunky",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "másla",
+      "amount": 2,
+      "unit": "polevkova-lzice"
+    },
+    {
+      "name": "zeleninového bujónu",
+      "amount": 1,
+      "unit": "kostka"
+    },
+    {
+      "name": "horké vody na bujón",
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "name": "hrášku",
+      "amount": 1,
+      "unit": "mala-konzerva"
+    },
+    {
+      "name": "strouhaného sýra",
+      "amount": 200,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    "Do hrnce nalijeme asi litr vody, přivedeme k varu, vložíme opláchnuté sáčky s rýží a vaříme pod pokličkou o 2 minuty kratší dobu, než je na obalu.",
+    "V hrnku horké vody rozpustíme zeleninový bujón.",
+    "V druhém hrnci rozehřejeme máslo, přidáme cibuli nakrájenou nadrobno, po chvíli šunku na kousky a osmahneme do zlatova.",
+    "Uvařenou rýži krátce ochladíme pod tekoucí vodou, rozstřihneme sáčky a vsypeme ji do hrnce se šunkou a cibulí.",
+    "Podlijeme bujónem, přisypeme okapaný hrášek a vše promícháme.",
+    "Jakmile rýže není vodnatá, vsypeme strouhaný sýr a pod pokličkou necháme roztéct.",
+    "Podáváme s kyselými okurkami."
+  ],
+  "servings_options": [
+    1,
+    2,
+    3,
+    4
+  ]
+}

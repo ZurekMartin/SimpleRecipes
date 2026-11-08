@@ -71,6 +71,42 @@
         "many": "špetky",
         "other": "špetek"
       }
+    },
+    "sacek": {
+      "kind": "count",
+      "forms": {
+        "one": "sáček",
+        "few": "sáčky",
+        "many": "sáčku",
+        "other": "sáčků"
+      }
+    },
+    "mala-konzerva": {
+      "kind": "count",
+      "forms": {
+        "one": "malá konzerva",
+        "few": "malé konzervy",
+        "many": "malé konzervy",
+        "other": "malých konzerv"
+      }
+    },
+    "kostka": {
+      "kind": "spoon",
+      "forms": {
+        "one": "kostka",
+        "few": "kostky",
+        "many": "kostky",
+        "other": "kostek"
+      }
+    },
+    "kapka": {
+      "kind": "count",
+      "forms": {
+        "one": "kapka",
+        "few": "kapky",
+        "many": "kapky",
+        "other": "kapek"
+      }
     }
   },
   "nouns": {
@@ -98,14 +134,6 @@
         "other": "kusů"
       }
     },
-    "mozzarella": {
-      "forms": {
-        "one": "mozzarella",
-        "few": "mozzarelly",
-        "many": "mozzarelly",
-        "other": "mozzarell"
-      }
-    },
     "hermelin": {
       "forms": {
         "one": "hermelín",
@@ -130,6 +158,30 @@
         "other": "cibulí"
       },
       "small": "malá cibule"
+    },
+    "velka-tortilla": {
+      "forms": {
+        "one": "velká tortilla",
+        "few": "velké tortilly",
+        "many": "velké tortilly",
+        "other": "velkých tortill"
+      }
+    },
+    "paratko": {
+      "forms": {
+        "one": "párátko",
+        "few": "párátka",
+        "many": "párátka",
+        "other": "párátek"
+      }
+    },
+    "sirup": {
+      "forms": {
+        "one": "ml sirupu",
+        "few": "ml sirupu",
+        "many": "ml sirupu",
+        "other": "ml sirupu"
+      }
     }
   }
 }
