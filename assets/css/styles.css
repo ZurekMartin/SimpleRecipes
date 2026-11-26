@@ -956,6 +956,15 @@ input {
   &:active {
     transform: scale(0.92);
   }
+
+  &:disabled {
+    background: var(--sec-soft);
+    color: var(--muted);
+    box-shadow: none;
+    opacity: 0.45;
+    cursor: default;
+    transform: none;
+  }
 }
 
 .servings-unit {

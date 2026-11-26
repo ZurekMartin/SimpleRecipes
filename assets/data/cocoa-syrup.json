@@ -1,0 +1,50 @@
+{
+  "id": "cocoa-syrup",
+  "title": "Kakaový sirup",
+  "description": "Domácí sirup z kakaa, který dodá čokoládovou chuť do kávy i mléka.",
+  "image": "assets/img/photo.jpg",
+  "servings": 450,
+  "servings_unit": "sirup",
+  "tags": [
+    "Sladké",
+    "Sirup"
+  ],
+  "ingredients_types": [
+    "Kakao",
+    "Cukr",
+    "Sůl"
+  ],
+  "ingredients": [
+    {
+      "name": "holandského kakaa",
+      "amount": 30,
+      "unit": "g"
+    },
+    {
+      "name": "vody",
+      "amount": 260,
+      "unit": "ml"
+    },
+    {
+      "name": "cukru krystal",
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "name": "soli",
+      "amount": 2,
+      "unit": "spetka"
+    }
+  ],
+  "steps": [
+    "Lahve necháme vyvařit ve vroucí vodě po dobu 15 minut. Pokud mají lahve plastové nebo silikonové prvky, lahve pouze vymyjeme mýdlovou vodou a necháme řádně vyschnout.",
+    "Holandské kakao prosejeme přes sítko, přidáme cukr se solí a v hrnci s tlustým dnem důkladně promícháme.",
+    "Směs zalijeme studenou vodou a metlou prošleháme do hladka. Hrnec by měl pojmout alespoň trojnásobek objemu sirupu, protože kakao pění.",
+    "Za stálého míchání přivedeme k varu, stáhneme plamen a bez pokličky 5 minut mírně vaříme. Po celou dobu mícháme ode dna.",
+    "Sirup změříme a upravíme na objem hotového sirupu, přebytek odpaříme a případný schodek doplníme převařenou vodou.",
+    "Horký sirup promícháme, nalijeme do vyvařených horkých lahví, necháme 1 cm pod hrdlem a hned zavřeme. Sirup skladujeme v lednici asi 2 až 3 týdny."
+  ],
+  "servings_options": [
+    450
+  ]
+}

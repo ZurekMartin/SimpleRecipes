@@ -1,0 +1,97 @@
+{
+  "id": "potato-pancakes",
+  "title": "Křupavé bramboráky",
+  "description": "Tradiční bramboráky s česnekem a majoránkou smažené dozlatova na sádle.",
+  "image": "assets/img/photo.jpg",
+  "servings": 4,
+  "servings_unit": "porce",
+  "tags": [
+    "Slané"
+  ],
+  "ingredients_types": [
+    "Brambory",
+    "Česnek",
+    "Hladká mouka",
+    "Vejce",
+    "Mléko",
+    "Majoránka",
+    "Sádlo",
+    "Sůl",
+    "Černý pepř"
+  ],
+  "ingredients": [
+    {
+      "name": "brambor",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "name": "česneku",
+      "amount": 5,
+      "unit": "strouzek",
+      "scale": {
+        "table": {
+          "2": 3,
+          "4": 5,
+          "6": 7,
+          "8": 10
+        }
+      }
+    },
+    {
+      "name": "hladké mouky",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "ref": "vejce",
+      "amount": 2
+    },
+    {
+      "name": "mléka",
+      "amount": 100,
+      "unit": "ml"
+    },
+    {
+      "name": "sušené majoránky",
+      "amount": 1,
+      "unit": "polevkova-lzice",
+      "scale": {
+        "table": {
+          "2": 0.5,
+          "4": 1,
+          "6": 1.5,
+          "8": 2
+        }
+      }
+    },
+    {
+      "name": "sádlo",
+      "amount": null
+    },
+    {
+      "name": "soli",
+      "amount": null,
+      "unit": "spetka"
+    },
+    {
+      "name": "čerstvě namletého pepře",
+      "amount": null,
+      "unit": "spetka"
+    }
+  ],
+  "steps": [
+    "Brambory oloupeme, nastrouháme nahrubo a vymačkáme, abychom je zbavili přebytečné vody a škrobu.",
+    "Přidáme vejce, sůl, pepř, utřený česnek, majoránku, hladkou mouku a přilijeme mléko.",
+    "Důkladně promícháme, aby se vše spojilo v těsto. Pokud je moc tuhé, naředíme ho trochou mléka nebo vymačkanou vodou z brambor.",
+    "Na pánvi rozpustíme dostatek sádla, aby bramboráky v tuku plavaly a nenasákly ho.",
+    "Naběračkou vlijeme těsto do pánve a rozetřeme ho ke krajům.",
+    "Smažíme po obou stranách dozlatova. Hotové bramboráky necháme odsát na papírových utěrkách."
+  ],
+  "servings_options": [
+    2,
+    4,
+    6,
+    8
+  ]
+}

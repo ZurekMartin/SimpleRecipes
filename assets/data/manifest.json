@@ -1,12 +1,14 @@
 {
   "recipes": [
     "assets/data/cinnamon-syrup.json",
+    "assets/data/cocoa-syrup.json",    
     "assets/data/pancakes.json",
     "assets/data/pepper-sauce.json",
     "assets/data/pizza-dough.json",
     "assets/data/pizza-sauce.json",
     "assets/data/pizza-toppings.json",
     "assets/data/pork-slices.json",
+    "assets/data/potato-pancakes.json",
     "assets/data/risi-bisi.json",
     "assets/data/tortilla-pizza.json"
   ]

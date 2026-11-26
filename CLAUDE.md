@@ -56,6 +56,7 @@ assets/img/favicon.png              favicon a og:image
 - `scale: { "table": { "2": 1, "4": [2, 3] } }` přepíše výpočet pro zvolený počet porcí. Hodnota může být číslo, nebo pole `[amount, amount_max]`.
 - `tags` tvoří filtr „Kategorie“, `ingredients_types` filtr „Co mám doma“.
 - Výchozí množství receptu se nesmí změnit bez výslovné žádosti. Škálování běží jen v JS.
+- `steps` neobsahují přesné míry surovin, jen poměry (např. „tři pětiny objemu hotového sirupu“).
 - Nový recept přidat do `manifest.json`.
 - Nová jednotka, substantivum nebo tvar porcí patří do `lexicon.json`, ne do receptu.
 - Skloňování a zaokrouhlování jde výhradně přes pomocné funkce v `script.js` (`formatCount`, `roundQuantity`, `nounForm`, `describeItem`). Text se nikde neskládá ručně.
@@ -63,7 +64,7 @@ assets/img/favicon.png              favicon a og:image
 ## Funkce
 
 - **Přehled:** fulltextové hledání přes název, popis, štítky a suroviny. Filtry jsou OR uvnitř skupiny a AND mezi skupinami. Zobrazení seznam nebo karty, uložené zvlášť pro desktop a mobil. Karty v mřížce jsou čtvercové, výška textové části se počítá pro každý řádek zvlášť podle nejvyššího obsahu (`equalizeCardRows`) a obrázek vyplní zbytek karty.
-- **Detail:** stepper 1–20 porcí přepočítá suroviny nelineárně podle druhu jednotky (`scaledIngredients`). Skloňují se počet porcí, jednotky a počitatelná substantiva. Přidání do košíku, volba „Nezhasínat displej“ (Screen Wake Lock).
+- **Detail:** stepper 1–20 porcí přepočítá suroviny nelineárně podle druhu jednotky (`scaledIngredients`). Tlačítka stepperu jsou vidět vždy; směr, kterým nelze přidat nebo ubrat, je zašedlý (u jediné hodnoty v `servings_options` oba). Skloňují se počet porcí, jednotky a počitatelná substantiva. Přidání do košíku, volba „Nezhasínat displej“ (Screen Wake Lock).
 - **Košík:** agregace surovin z receptů přes `key` (`ref` nebo `název|jednotka`), sčítání rozsahů, rozpad podle receptů. Vlastní položky (`custom`) z vyhledávacího pole, které nabízí zásobník. Odškrtnuté položky se přeškrtnou a řadí dolů. Části jedné suroviny z více receptů se sčítají před zaokrouhlením. Sdílení odešle nezaškrtnuté položky jako text bez nezalomitelných mezer.
 - **Sdílení:** `navigator.share`, jinak kopie do schránky. Když sdílení není dostupné, tlačítko zobrazuje ikonu kopírování.
 - **Téma:** světlé, tmavé nebo podle zařízení.

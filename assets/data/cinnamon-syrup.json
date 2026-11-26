@@ -16,61 +16,25 @@
   ],
   "ingredients": [
     {
-      "name": "celé skořice",
+      "name": "celé cejlonské skořice",
       "amount": 34,
       "unit": "g",
-      "scale": {
-        "table": {
-          "225": 17,
-          "450": 34,
-          "675": 51,
-          "900": 68
-        }
-      }
+      "scale": "fixed"
     },
     {
       "name": "vody",
-      "amount": 400,
+      "amount": 300,
       "unit": "ml"
     },
     {
       "name": "cukru krystal",
-      "amount": 230,
-      "unit": "g",
-      "scale": {
-        "table": {
-          "225": 115,
-          "450": 230,
-          "675": 345,
-          "900": 460
-        }
-      }
+      "amount": 300,
+      "unit": "g"
     },
     {
       "name": "citronové šťávy",
-      "amount": 6,
-      "amount_max": 8,
-      "unit": "kapka",
-      "scale": {
-        "table": {
-          "225": [
-            3,
-            4
-          ],
-          "450": [
-            6,
-            8
-          ],
-          "675": [
-            9,
-            12
-          ],
-          "900": [
-            12,
-            16
-          ]
-        }
-      }
+      "amount": 8,
+      "unit": "kapka"
     }
   ],
   "steps": [
@@ -79,14 +43,11 @@
     "Hrnec odstavíme a necháme 30 minut odpočívat pod pokličkou.",
     "V mezičase necháme lahve vyvařit ve vroucí vodě po dobu 15 minut. Pokud mají lahve plastové nebo silikonové prvky, lahve pouze vymyjeme mýdlovou vodou a necháme řádně vyschnout.",
     "Louh scedíme přes sítko, skořici lehce vymačkáme lžící a louh změříme.",
-    "Louh upravíme na dvě třetiny objemu hotového sirupu, přebytek odpaříme a případný schodek doplníme vodou.",
-    "Přidáme cukr s citronovou šťávou a za míchání zahříváme dokud se cukr nerozpustí.",
-    "Horký sirup nalijeme do vyvařených horkých lahví, necháme 1 cm pod hrdlem a hned zavřeme."
+    "Louh upravíme na tři pětiny objemu hotového sirupu, přebytek zvolna odpaříme a případný schodek doplníme vodou.",
+    "Přidáme cukr s citronovou šťávou a za míchání zahříváme, dokud se cukr nerozpustí, a přivedeme téměř k varu.",
+    "Horký sirup nalijeme do vyvařených horkých lahví, necháme 1 cm pod hrdlem a hned zavřeme. Sirup skladujeme v lednici asi 2 až 3 týdny."
   ],
   "servings_options": [
-    225,
-    450,
-    675,
-    900
+    450
   ]
 }

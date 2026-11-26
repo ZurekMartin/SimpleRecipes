@@ -681,6 +681,12 @@ const addButtonMarkup = done => `${icon(done ? 'check' : 'list-plus')}<span clas
 const renderRecipe = (recipe, root, dict) => {
   const base = recipe.servings || 1;
   let current = base;
+  const options = recipe.servings_options;
+  const stepTo = direction => {
+    if (options) return options[options.indexOf(current) + direction];
+    const next = current + direction;
+    return next >= 1 && next <= 20 ? next : undefined;
+  };
 
   const tags = (recipe.tags ?? []).map(tag => `<span class="tag">${esc(tag)}</span>`).join('');
   const steps = (recipe.steps ?? []).map((step, index) => `
@@ -733,6 +739,9 @@ const renderRecipe = (recipe, root, dict) => {
   const drawIngredients = () => {
     output.textContent = String(current);
     servingsUnit.textContent = nounForm(dict, recipe.servings_unit, current);
+    $$('[data-step]', root).forEach(button => {
+      button.disabled = stepTo(Number(button.dataset.step)) === undefined;
+    });
     ingredientList.innerHTML = currentItems().map(item => {
       const described = describeItem(item, dict);
       return `
@@ -751,11 +760,8 @@ const renderRecipe = (recipe, root, dict) => {
     }
     const stepButton = event.target.closest('[data-step]');
     if (!stepButton) return;
-    const options = recipe.servings_options;
-    const next = options
-      ? options[options.indexOf(current) + Number(stepButton.dataset.step)]
-      : current + Number(stepButton.dataset.step);
-    if (next === undefined || next < 1 || (!options && next > 20)) return;
+    const next = stepTo(Number(stepButton.dataset.step));
+    if (next === undefined) return;
     current = next;
     drawIngredients();
   });
